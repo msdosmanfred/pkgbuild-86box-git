@@ -1,6 +1,6 @@
 pkgbase = 86box-git
 	pkgdesc = An emulator for classic IBM PC clones
-	pkgver = 6.0.r9190.ga8b3f3d19a
+	pkgver = 6.0.r9286.ga561f73f0f
 	pkgrel = 1
 	url = https://86box.net/
 	arch = x86_64
